@@ -5,7 +5,7 @@ LIC_FILES_CHKSUM = "file://${COMMON_LICENSE_DIR}/MIT;md5=0835ade698e0bcf8506ecda
 SRC_URI = "git://git@github.com/adrianfelsky/aeld-assignments-adrianfelsky.git;protocol=ssh;branch=assignment-6-part-1"
 
 PV = "1.0+git${SRCPV}"
-SRCREV = "aeb118ac2d7296e22ec2ad959ff09490c19854ea"
+SRCREV = "ad63d4ab62545ee85eb303715c31403d8a41bd33"
 
 FILES:${PN} += "${bindir}/aesdsocket ${sysconfdir}/init.d/aesdsocket-start-stop"
 
